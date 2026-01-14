@@ -1,0 +1,28 @@
+.field{
+    border: 2px solid sandybrown;
+    background-color: green;
+}
+
+.bat{
+    transform-origin:top right;
+    transition: transform 0.1s ease-in;
+}
+
+.ball{
+    width: 50px;
+    height: 70px;
+    border: 1px dotted white;
+    background-color: red;
+    border-radius:50% ;
+    position: relative;
+    left: 543px;
+    transition: transform 1s ease-out 0.1s;
+}
+
+.field:hover .bat{
+    transform: rotate(-50deg);
+}
+
+.field:hover .ball{
+    transform: translate(1250px , -100px);
+}
